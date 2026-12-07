@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Radius Training Center | Register</title>
+</head>
+<body>
+    <header>
+        <a href="index.html">
+            <img src="images/radius-training-center-logo.svg" alt="Radius Training Center logo" width="72" height="72">
+        </a>
+        <h1>Register for Training</h1>
+        <p>Tell us which course you are interested in.</p>
+    </header>
+
+    <nav aria-label="Main navigation">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="register.html" aria-current="page">Register</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Registration Form</h2>
+            <p>Complete the form to register your interest. This demonstration form does not send or store your information.</p>
+            <form id="registration-form">
+                <p>
+                    <label for="name">Full name</label><br>
+                    <input type="text" id="name" name="name" autocomplete="name" required>
+                </p>
+                <p>
+                    <label for="email">Email address</label><br>
+                    <input type="email" id="email" name="email" autocomplete="email" required>
+                </p>
+                <p>
+                    <label for="phone">Phone number</label><br>
+                    <input type="tel" id="phone" name="phone" autocomplete="tel" required>
+                </p>
+                <p>
+                    <label for="course">Preferred course</label><br>
+                    <select id="course" name="course" required>
+                        <option value="">Select a course</option>
+                        <option value="html">HTML Fundamentals</option>
+                        <option value="css">CSS Web Design</option>
+                        <option value="javascript">JavaScript Programming</option>
+                    </select>
+                </p>
+                <button type="submit">Submit registration</button>
+            </form>
+            <p id="registration-message" role="status" aria-live="polite"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Radius Training Center.</p>
+    </footer>
+
+    <script>
+        document.getElementById("registration-form").addEventListener("submit", function (event) {
+            event.preventDefault();
+            const name = document.getElementById("name").value.trim();
+            document.getElementById("registration-message").textContent =
+                "Thank you, " + name + ". Your registration details were checked in this demo, but were not sent or saved.";
+        });
+    </script>
+</body>
+</html>
