@@ -1,71 +1,134 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Radius Training Center | Register</title>
-</head>
-<body>
-    <header>
-        <a href="index.html">
-            <img src="images/radius-training-center-logo.svg" alt="Radius Training Center logo" width="72" height="72">
-        </a>
-        <h1>Register for Training</h1>
-        <p>Tell us which course you are interested in.</p>
-    </header>
+<h1>Course Registration</h1>
 
-    <nav aria-label="Main navigation">
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="services.html">Services</a></li>
-            <li><a href="register.html" aria-current="page">Register</a></li>
-        </ul>
-    </nav>
+<nav aria-label="Main navigation">
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="schedule.html">Schedule</a></li>
+        <li><a href="register.html">Register</a></li>
+    </ul>
+</nav>
 
-    <main>
-        <section>
-            <h2>Registration Form</h2>
-            <p>Complete the form to register your interest. This demonstration form does not send or store your information.</p>
-            <form id="registration-form">
-                <p>
-                    <label for="name">Full name</label><br>
-                    <input type="text" id="name" name="name" autocomplete="name" required>
-                </p>
-                <p>
-                    <label for="email">Email address</label><br>
-                    <input type="email" id="email" name="email" autocomplete="email" required>
-                </p>
-                <p>
-                    <label for="phone">Phone number</label><br>
-                    <input type="tel" id="phone" name="phone" autocomplete="tel" required>
-                </p>
-                <p>
-                    <label for="course">Preferred course</label><br>
-                    <select id="course" name="course" required>
-                        <option value="">Select a course</option>
-                        <option value="html">HTML Fundamentals</option>
-                        <option value="css">CSS Web Design</option>
-                        <option value="javascript">JavaScript Programming</option>
-                    </select>
-                </p>
-                <button type="submit">Submit registration</button>
-            </form>
-            <p id="registration-message" role="status" aria-live="polite"></p>
-        </section>
-    </main>
+<h2>Register for a Course</h2>
 
-    <footer>
-        <p>&copy; 2026 Radius Training Center.</p>
-    </footer>
+<form action="#" method="post">
 
-    <script>
-        document.getElementById("registration-form").addEventListener("submit", function (event) {
-            event.preventDefault();
-            const name = document.getElementById("name").value.trim();
-            document.getElementById("registration-message").textContent =
-                "Thank you, " + name + ". Your registration details were checked in this demo, but were not sent or saved.";
-        });
-    </script>
-</body>
-</html>
+    <fieldset>
+        <legend>Personal Information</legend>
+
+        <p>
+            <label for="fullname">Full Name:</label><br>
+            <input type="text" id="fullname" name="fullname"
+                   minlength="3" required>
+        </p>
+
+        <p>
+            <label for="email">Email Address:</label><br>
+            <input type="email" id="email" name="email" required>
+        </p>
+
+        <p>
+            <label for="phone">Phone Number:</label><br>
+            <input type="tel" id="phone" name="phone" required>
+        </p>
+
+        <p>
+            <label for="dob">Date of Birth:</label><br>
+            <input type="date" id="dob" name="dob"
+                   min="2000-01-01" max="2010-12-31" required>
+        </p>
+
+        <p>
+            <label for="experience">Years of Experience:</label><br>
+            <input type="number" id="experience" name="experience"
+                   min="0" max="40">
+        </p>
+    </fieldset>
+
+    <fieldset>
+        <legend>Account Details</legend>
+
+        <p>
+            <label for="username">Username:</label><br>
+            <input type="text" id="username" name="username"
+                   pattern="[A-Za-z0-9_]{4,20}" required>
+        </p>
+
+        <p>
+            <label for="password">Password:</label><br>
+            <input type="password" id="password" name="password"
+                   minlength="8" required>
+        </p>
+
+        <p>
+            <label for="location">Training Center Location:</label><br>
+            <select id="location" name="location">
+                <option value="">Select a location</option>
+                <option value="addis-ababa">Addis Ababa</option>
+                <option value="adama">Adama</option>
+                <option value="hawassa">Hawassa</option>
+                <option value="bahir-dar">Bahir Dar</option>
+            </select>
+        </p>
+
+        <p>
+            <label for="information">Additional Information:</label><br>
+            <textarea id="information" name="information"
+                      rows="4" cols="30"></textarea>
+        </p>
+    </fieldset>
+
+    <fieldset>
+        <legend>Preferred Course</legend>
+
+        <input type="radio" id="html" name="course" value="html">
+        <label for="html">HTML &amp; CSS</label><br>
+
+        <input type="radio" id="javascript" name="course" value="javascript">
+        <label for="javascript">JavaScript</label><br>
+
+        <input type="radio" id="cpp" name="course" value="cpp">
+        <label for="cpp">C++ Programming</label><br>
+
+        <input type="radio" id="python" name="course" value="python">
+        <label for="python">Python</label>
+    </fieldset>
+
+    <fieldset>
+        <legend>Preferences and Agreement</legend>
+
+        <p>
+            <input type="checkbox" id="newsletter" name="newsletter">
+            <label for="newsletter">
+                Receive training updates and newsletters
+            </label>
+        </p>
+
+        <p>
+            <input type="checkbox" id="terms" name="terms" required>
+            <label for="terms">
+                I agree to the terms and conditions
+            </label>
+        </p>
+    </fieldset>
+
+    <p>
+        <button type="submit">Register</button>
+        <button type="reset">Reset Form</button>
+    </p>
+
+</form>
+
+<hr>
+
+<h2>Search Courses</h2>
+
+<form action="services.html" method="get">
+    <label for="search">Search for a Course:</label><br>
+    <input type="search" id="search" name="search">
+    <button type="submit">Search</button>
+</form>
+
+<footer>
+    <p>&copy; 2026 AR Training Center</p>
+</footer>
