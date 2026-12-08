@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Register for a course at Radius Training Center.">
+    <title>Radius Training Center | Register</title>
+</head>
+<body>
+    <a href="#main-content">Skip to main content</a>
+
+    <header>
+        <h1>Course Registration</h1>
+    </header>
+
+    <nav aria-label="Main navigation">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="schedule.html">Schedule</a></li>
+            <li><a href="register.html" aria-current="page">Register</a></li>
+        </ul>
+    </nav>
+
+    <main id="main-content">
+        <h2>Register for a Course</h2>
+
+        <form action="#" method="post">
+
+            <fieldset>
+                <legend>Personal Information</legend>
+
+                <p>
+                    <label for="fullname">Full Name:</label><br>
+                    <input type="text" id="fullname" name="fullname"
+                           autocomplete="name" minlength="3" required>
+                </p>
+
+                <p>
+                    <label for="email">Email Address:</label><br>
+                    <input type="email" id="email" name="email"
+                           autocomplete="email" required>
+                </p>
+
+                <p>
+                    <label for="phone">Phone Number:</label><br>
+                    <input type="tel" id="phone" name="phone"
+                           autocomplete="tel" required>
+                </p>
+
+                <p>
+                    <label for="dob">Date of Birth:</label><br>
+                    <input type="date" id="dob" name="dob"
+                           autocomplete="bday"
+                           min="2000-01-01" max="2010-12-31" required>
+                </p>
+
+                <p>
+                    <label for="experience">Years of Experience:</label><br>
+                    <input type="number" id="experience" name="experience"
+                           min="0" max="40">
+                </p>
+            </fieldset>
+
+            <fieldset>
+                <legend>Account Details</legend>
+
+                <p>
+                    <label for="username">Username:</label><br>
+                    <input type="text" id="username" name="username"
+                           autocomplete="username"
+                           pattern="[A-Za-z0-9_]{4,20}"
+                           title="Username must be 4 to 20 characters: letters, numbers or underscores."
+                           required>
+                </p>
+
+                <p>
+                    <label for="password">Password:</label><br>
+                    <input type="password" id="password" name="password"
+                           autocomplete="new-password" minlength="8" required>
+                </p>
+
+                <p>
+                    <label for="location">Training Center Location:</label><br>
+                    <select id="location" name="location">
+                        <option value="">Select a location</option>
+                        <option value="addis-ababa">Addis Ababa</option>
+                        <option value="adama">Adama</option>
+                        <option value="hawassa">Hawassa</option>
+                        <option value="bahir-dar">Bahir Dar</option>
+                    </select>
+                </p>
+
+                <p>
+                    <label for="information">Additional Information:</label><br>
+                    <textarea id="information" name="information"
+                              rows="4" cols="30"></textarea>
+                </p>
+            </fieldset>
+
+            <fieldset>
+                <legend>Preferred Course</legend>
+
+                <input type="radio" id="html" name="course" value="html">
+                <label for="html">HTML &amp; CSS</label><br>
+
+                <input type="radio" id="javascript" name="course" value="javascript">
+                <label for="javascript">JavaScript</label><br>
+
+                <input type="radio" id="cpp" name="course" value="cpp">
+                <label for="cpp">C++ Programming</label><br>
+
+                <input type="radio" id="python" name="course" value="python">
+                <label for="python">Python</label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Preferences and Agreement</legend>
+
+                <p>
+                    <input type="checkbox" id="newsletter" name="newsletter">
+                    <label for="newsletter">Receive training updates and newsletters</label>
+                </p>
+
+                <p>
+                    <input type="checkbox" id="terms" name="terms" required>
+                    <label for="terms">I agree to the terms and conditions</label>
+                </p>
+            </fieldset>
+
+            <p>
+                <button type="submit">Register</button>
+                <button type="reset">Reset Form</button>
+            </p>
+
+        </form>
+
+        <hr>
+
+        <section>
+            <h2>Search Courses</h2>
+
+            <form action="shedule.html" method="get">
+                <label for="search">Search for a Course:</label><br>
+                <input type="search" id="search" name="search">
+                <button type="submit">Search</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Radius Training Center</p>
+    </footer>
+</body>
+</html>
