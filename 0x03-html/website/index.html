@@ -3,27 +3,32 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore practical technology training programs at Radius Training Center.">
     <title>Radius Training Center | Home</title>
 </head>
 <body>
-    <header>
+    <a href="#main-content">Skip to main content</a>
+
+    <header id="top">
         <a href="index.html">
             <img src="images/radius-training-center-logo.svg" alt="Radius Training Center logo" width="72" height="72">
         </a>
         <h1>Welcome to Radius Training Center</h1>
         <p>Practical technology skills for your next step.</p>
+
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html" aria-current="page">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="register.html">Register</a></li>
+            </ul>
+        </nav>
     </header>
 
-    <nav aria-label="Main navigation">
-        <ul>
-            <li><a href="index.html" aria-current="page">Home</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="services.html">Services</a></li>
-            <li><a href="register.html">Register</a></li>
-        </ul>
-    </nav>
+    <main id="main-content">
+        <p><a href="#courses">Go to Courses Section</a></p>
 
-    <main>
         <section>
             <h2>Build Your Technology Skills</h2>
             <p>Radius Training Center provides practical technology education for students and beginners.</p>
@@ -43,15 +48,27 @@
             </ul>
         </section>
 
-        <section>
-            <h2>Our Training Programs</h2>
+        <section id="courses">
+            <h2><span aria-hidden="true">★</span> Our Training Programs</h2>
             <p>Explore computer skills, HTML, CSS, and JavaScript training.</p>
             <p><a href="about.html">Learn more about Radius Training Center</a>.</p>
         </section>
+
+        <img src="./images/classroom.jpg" alt="Students attending a classroom lecture" width="400" height="267"
+            loading="lazy" decoding="async">
+
+        <br><br>
+
+        <img src="./images/comlab.webp" alt="Computer laboratory with desktop workstations" width="400" height="255"
+            loading="lazy" decoding="async">
     </main>
 
     <footer>
         <p>&copy; 2026 Radius Training Center.</p>
+
+        <p>
+            <a href="#top" aria-label="Back to top">↑</a>
+        </p>
     </footer>
 </body>
 </html>
