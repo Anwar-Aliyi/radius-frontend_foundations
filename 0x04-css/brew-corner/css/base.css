@@ -1,0 +1,34 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+
+}
+.site-header {
+
+}
+.site-nav {
+
+}
+.menu-card {
+    padding: 20px;
+    border: 2px solid black;
+    margin: 23px;
+}
+.nav-link {
+display: inline-block;
+padding: 20px;
+}
+#welcome {
+
+}
+.menu-card p {
+ background-color: red;
+}
+p {
+    background-color: yellow;
+}
+.menu-card h2 {
+
+}
