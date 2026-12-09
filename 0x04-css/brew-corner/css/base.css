@@ -4,29 +4,55 @@
 
 body {
     margin: 0;
-    color: saddlebrown;
+    color: var(--color-text);
+    background-color: var(--color-bg);
+    font-family: "Poppins", sans-serif;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.6;
+    letter-spacing: 0.02em;
 }
 
 p {
-    color: goldenrod;
+    color: var(--color-primary);
 }
 
-.menu-card {
-    padding: 1rem;
-    border: 2px solid;
-    margin: 1rem;
+.header {
+    padding: var(--space-md);
+    background-color: var(--color-primary);
 }
 
-.nav-link {
-    display: inline-block;
-    padding: 0.5em;
-}
-
-#welcome {
-    font-size: 2rem;
+.nav {
     text-align: center;
 }
 
-.menu-card p {
-    color: #3f2a1d;
+.nav__link {
+    display: inline-block;
+    padding: 0.5em var(--space-sm);
+    color: var(--color-bg);
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+.header__title {
+    margin: 0;
+    color: var(--color-bg);
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: 0.06em;
+}
+
+#welcome {
+    text-align: center;
+}
+
+.card {
+    padding: var(--space-md);
+    border: 2px solid var(--color-accent);
+    margin: var(--space-md);
+}
+
+.card p {
+    color: var(--color-text);
 }
