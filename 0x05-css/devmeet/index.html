@@ -2,8 +2,13 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
   <title>DevMeet</title>
+  <link rel="stylesheet" href="css/tokens.css">
   <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
 </head>
 <body>
   <div class="page">
@@ -15,26 +20,34 @@
       </nav>
     </header>
     <main class="page__main">
+      <section class="hero">
+      <h1 class="hero__title"></h1>
+      </section>
       <section id="about"></section>
       <section id="speakers">
         <article class="card">
           <h3 class="card__title"></h3>
           <p></p>
+          <div class="card__avatar"></div>
         </article>
         <article class="card">
           <h3 class="card__title"></h3>
           <p></p>
+          <div class="card__avatar"></div>
         </article>
         <article class="card">
           <h3 class="card__title"></h3>
           <p></p>
+          <div class="card__avatar"></div>
         </article>
         <article class="card">
           <h3 class="card__title"></h3>
           <p></p>
+          <div class="card__avatar"></div>
         </article>
       </section>
       <section id="schedule">
+        <div class="schedule-wrap">
         <table class="schedule">
           <caption></caption>
           <thead>
@@ -49,6 +62,7 @@
             </tr>
           </tbody>
         </table>
+         </div>
       </section>
     </main>
     <aside class="page__sidebar"></aside>
