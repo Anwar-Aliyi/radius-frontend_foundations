@@ -13,15 +13,6 @@ body {
   text-transform: none;
   text-decoration: none;
 }
-.page__main {
-  grid-area: main;
-}
-.page__sidebar {
-  grid-area: sidebar;
-}
-.page__footer {
-  grid-area: footer;
-}
 .card {
   position: relative;
   padding: var(--space-md);
