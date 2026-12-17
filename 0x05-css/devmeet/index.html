@@ -9,23 +9,39 @@
   <link rel="stylesheet" href="css/tokens.css">
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/layout.css">
 </head>
 <body>
   <div class="page">
     <header class="page__header">
       <nav class="nav">
-        <a class="nav__link" href="#about"></a>
-        <a class="nav__link" href="#speakers"></a>
-        <a class="nav__link" href="#schedule"></a>
+        <a class="nav__link" href="#about">About</a>
+        <a class="nav__link" href="#speakers">Speakers</a>
+        <a class="nav__link" href="#schedule">Schedule</a>
       </nav>
     </header>
     <main class="page__main">
       <section class="hero">
-      <h1 class="hero__title"></h1>
-      </section>
-      <section id="about"></section>
+  <h1 class="hero__title">Welcome to DevMeet 2026</h1>
+  <p>Connect, Learn, and Build the Future of Web Development.</p>
+  <a href="#schedule" class="button">View Schedule</a>
+</section>
+      <section id="about">
+  <h2>About DevMeet</h2>
+  <p>
+    DevMeet is a web development event where developers,
+    students, and technology enthusiasts come together
+    to share knowledge, learn new skills, and build connections.
+  </p>
+  <p>
+    Join us for exciting sessions covering HTML, CSS,
+    JavaScript, responsive design, React, and backend development.
+  </p>
+</section>
       <section id="speakers">
-        <article class="card">
+        <div class="cards">
+        <article class="card card--featured">
+          <span class="card__badge">keynote</span>
           <h3 class="card__title"></h3>
           <p></p>
           <div class="card__avatar"></div>
@@ -45,6 +61,7 @@
           <p></p>
           <div class="card__avatar"></div>
         </article>
+        </div>
       </section>
       <section id="schedule">
         <div class="schedule-wrap">
@@ -90,8 +107,48 @@
          </div>
       </section>
     </main>
-    <aside class="page__sidebar"></aside>
-    <footer class="page__footer"></footer>
+    <aside class="page__sidebar">
+  <h2>Event Information</h2>
+
+  <div class="sidebar__item">
+    <h3>Date</h3>
+    <p>December 20, 2026</p>
+  </div>
+
+  <div class="sidebar__item">
+    <h3>Location</h3>
+    <p>Technology Innovation Center</p>
+  </div>
+
+  <div class="sidebar__item">
+    <h3>Time</h3>
+    <p>09:00 AM - 04:00 PM</p>
+  </div>
+
+  <div class="sidebar__item">
+    <h3>Contact</h3>
+    <p>info@devmeet.com</p>
+  </div>
+
+  <a href="register.html" class="button">Register Now</a>
+</aside>
+    <footer class="page__footer">
+  <div class="footer__content">
+    <h2>DevMeet</h2>
+    <p>Connecting developers and building the future together.</p>
+
+    <nav class="footer__nav">
+      <a href="#about">About</a>
+      <a href="#speakers">Speakers</a>
+      <a href="#schedule">Schedule</a>
+      <a href="register.html">Register</a>
+    </nav>
+
+    <p class="footer__copyright">
+      &copy; 2026 DevMeet. All rights reserved.
+    </p>
+  </div>
+</footer>
   </div>
 </body>
 </html>

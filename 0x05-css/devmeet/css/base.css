@@ -13,8 +13,17 @@ body {
   text-transform: none;
   text-decoration: none;
 }
-
+.page__main {
+  grid-area: main;
+}
+.page__sidebar {
+  grid-area: sidebar;
+}
+.page__footer {
+  grid-area: footer;
+}
 .card {
+  position: relative;
   padding: var(--space-md);
   border: 1px solid #ccc;
   margin: var(--space-md);
@@ -25,4 +34,32 @@ body {
 
 .card p {
   font-size: 1em;
+}
+.page__header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: var(--color-bg);
+
+}
+.nav__link:hover {
+  color: var(--color-accent);
+  transition: color 0.3s ease;
+}
+.schedule tbody tr:nth-child(even) {
+    background-color: #eeeeee;
+}
+.schedule tbody tr:first-child {
+    font-weight: bold;
+}
+.nav__link:focus {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 4px;
+}
+.form__actions {
+  display: flex;
+  gap: var(--space-md);
+}
+.form__actions button {
+  flex: 1;
 }
